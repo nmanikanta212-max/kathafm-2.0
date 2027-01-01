@@ -1,0 +1,6 @@
+{
+  "name": "KathaFM",
+  "description": "Serialized English & Telugu audio dramas with a 3-layer Web Audio mixer, interactive endings, AI recaps, Characterbot, and Creator Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
